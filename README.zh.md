@@ -201,3 +201,9 @@ create 的组织规则不在 README 重复展开。需要记住的边界是：�
 - 跳过预检、绕过正式入口，或临时拼 SDK/HTTP 脚本执行业务动作。
 - 对象、组织或跨组织关系不明确时继续猜测执行。
 - 报告类请求绕过 `jms_report.py`，改用临时拼装逻辑。
+
+## 许可证
+
+版权所有 © 2026 AcidEcho。
+
+本项目采用 GNU General Public License v3.0。完整文本见 [LICENSE](./LICENSE)。

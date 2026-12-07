@@ -201,3 +201,9 @@ The following requests are not executed:
 - Skipping preflight, bypassing formal entrypoints, or using temporary SDK/HTTP scripts for business actions.
 - Continuing by guessing when objects, organizations, or cross-organization relationships are unclear.
 - Bypassing `jms_report.py` for report requests and replacing it with ad hoc assembly logic.
+
+## License
+
+Copyright © 2026 AcidEcho.
+
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](./LICENSE) for the full text.
